@@ -1,7 +1,7 @@
 # Stephen C. Matthews
 
 **SOC Operations Lead | Senior Security Analyst | Incident Response Specialist | Security Consultant | L2/L3 Network Engineer**  
-Houston, TX | [LinkedIn](https://www.linkedin.com/) | schrismatthews861@gmail.com
+Houston, TX | [LinkedIn](https://www.linkedin.com/in/chrismatthews-cybersecurity) | schrismatthews861@gmail.com
 
 ---
 
